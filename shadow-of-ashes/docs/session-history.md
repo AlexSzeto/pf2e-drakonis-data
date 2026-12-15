@@ -125,3 +125,23 @@ and urge them to save the initiates working on excavation.
 3. The temple explodes in a wave of magical explosion, and the ashlings "unify" singing moonwake together.
 4. The PCs defeated the Shepard without gaining additional info
 5. The PCs convince Yitha to confront her father in the temple.
+ 
+# Temple of the Corrupt Soul (5th Firefall)
+(Session 10 Starts)
+1. The PCs go underground through the escape tunnel back into the lower floor of the temple
+2. The PCs saves Truthseeker Tighis
+3. The PCs defeat Lawbinder Grevik
+4. The PCs find the Shadow Labs
+
+# Shadow Laboratory and the Ritural of Unlife (5th Firefall)
+(Session 11 Starts)
+1. The PCs enter the shadow labs and free the slime
+2. The PCs enter the ritual chamber, defeats Prince Renu, and free the soul of Xovina inside the Tears. Lemmy is bound to Xovina. The silent city ending is triggered: All the infected are now peacefully dead, but Xovina was not able to reverse their conditions.
+3. The PCs leave Xyndrasis with the remaining survivors in tow, who wish to rebuild the city above and reconnect with Stormhaven and other surface dwellers.
+
+# A Stranger Arrives, a City in Revolt (6th Firefall)
+(Session 12 Starts)
+Prelude: Baekhun, an Asian inspired magical swordsman wakes up at the Northern shore of the main continent, he came from the land of Mist and Mountains, across the Sea of Lost Memories where all who traverse cannot remember why they crossed the sea. All he can remember is that he is looking for something... specific. He has the ability to aura sense the essence of Dragon Gods (an ability he is not fully aware how it works). Baekhun meets Brisa Gale at the shore, who gives him the instruction to cross the continent into Uruzad in search of the scent of Xovina.
+1. The PCs take a long rest. Hatherian leaves the party to stay with the Xyndrais.
+2. The PCs are ambushed on the way to Stormhaven by the remaining forces (via a staged broken wagon) from the Xyndrais ruins outpost, and in the middle of the fight Baekhun, sensing Lemmy's aura, helps, and joins the party.
+3. The PCs return to a Stormhaven on high alert. The 

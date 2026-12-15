@@ -1,0 +1,174 @@
+{
+  "ambiences": [],
+  "bgms": [],
+  "cards": [],
+  "description": "Fallout One Shot",
+  "docs": [],
+  "id": "the-oc",
+  "images": [
+    {
+      "path": "location-saddle-ranch-chophouse.jpg",
+      "label": "Saddle Ranch Chophouse",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "location-intro-3.jpg",
+      "label": "Location Intro 3",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "location-the-block-exterior.jpg",
+      "label": "Location The Block Exterior",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "location-borders-crossing-interior.jpg",
+      "label": "Location Borders Crossing Interior",
+      "tags": [
+        "location"
+      ],
+      "entry": {
+        "path": "location-borders-crossing-interior.jpg",
+        "label": "Location Borders Crossing Interior",
+        "tags": [
+          "location"
+        ]
+      }
+    },
+    {
+      "path": "location-irvine-company-megamart.jpg",
+      "label": "Location Irvine Company Megamart",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-irvine-company-suburb.jpg",
+      "label": "Location Irvine Company Suburb",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-james-irvine-xxii.jpg",
+      "label": "Location James Irvine Xxii",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-motel-infinity.jpg",
+      "label": "Location Motel Infinity",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-park-n-slam-stadium.jpg",
+      "label": "Location Park N Slam Stadium",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-borders-crossing-exterior.jpg",
+      "label": "Location Borders Crossing Exterior",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-the-cube.jpg",
+      "label": "Location The Cube",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-nuka-world-nuke-town-usa.jpg",
+      "label": "Location Nuka World Nuke Town Usa",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-nuka-world-jungle-cruise.jpg",
+      "label": "Location Nuka World Jungle Cruise",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-nuka-world-castle.jpg",
+      "label": "Location Nuka World Castle",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-balboa-broadwalk.jpg",
+      "label": "Location Balboa Broadwalk",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-intro-2.jpg",
+      "label": "Location Intro 2",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-intro-1.jpg",
+      "label": "Location Intro 1",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-walter-elias-bradburton.jpg",
+      "label": "Location Walter Elias Bradburton",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-nuka-world-prime-map.jpg",
+      "label": "Location Nuka World Prime Map",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-the-oc-map.jpg",
+      "label": "Location The Oc Map",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-wasteland.jpg",
+      "label": "Location Wasteland",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "location-fizztop-mountain.jpg",
+      "label": "Location Fizztop Mountain",
+      "tags": [
+        "portrait"
+      ]
+    }
+  ],
+  "maps": [],
+  "name": "The OC",
+  "treasures": []
+}

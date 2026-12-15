@@ -4929,6 +4929,295 @@
           "newline": true
         }
       ]
+    },
+    {
+      "name": "Gilded Rose Footman",
+      "type": "Creature 5",
+      "traits": [
+        "Medium"
+      ],
+      "stats": [
+        {
+          "name": "Perception",
+          "text": "+15"
+        },
+        {
+          "name": "Languages",
+          "text": "Common",
+          "newline": true
+        },
+        {
+          "name": "Skills",
+          "text": "Acrobatics +11, Athletics +15, Medicine +11, Survival +11,  0",
+          "newline": true
+        },
+        {
+          "name": "Str",
+          "text": "+4",
+          "newline": true
+        },
+        {
+          "name": "Dex",
+          "text": "+2"
+        },
+        {
+          "name": "Con",
+          "text": "+3"
+        },
+        {
+          "name": "Int",
+          "text": "+1"
+        },
+        {
+          "name": "Wis",
+          "text": "-1"
+        },
+        {
+          "name": "Cha",
+          "text": "0"
+        },
+        {
+          "name": "AC",
+          "text": "21",
+          "hr": true
+        },
+        {
+          "name": "Fort",
+          "text": "+15"
+        },
+        {
+          "name": "Ref",
+          "text": "+11"
+        },
+        {
+          "name": "Will",
+          "text": "+10"
+        },
+        {
+          "name": "HP",
+          "text": "65",
+          "newline": true
+        },
+        {
+          "name": "Speed",
+          "text": "25",
+          "hr": true
+        },
+        {
+          "name": "Melee",
+          "action": "single",
+          "text": "halberd (reach, trip) +15 1d10+8 P, S",
+          "newline": true
+        },
+        {
+          "name": "Arrest",
+          "text": "[reaction] On trip (vs reflex DC) success, spend [single] to immediately attempt to grapple (vs fort DC)",
+          "newline": true
+        },
+        {
+          "name": "Restrain",
+          "text": "[single] Apply manacles to a person grappled by another Gilded Rose member",
+          "newline": true
+        }
+      ],
+      "entry": {
+        "name": "Gilded Rose Footman",
+        "type": "Creature 5",
+        "traits": [
+          "Medium"
+        ],
+        "stats": [
+          {
+            "name": "Perception",
+            "text": "+15"
+          },
+          {
+            "name": "Languages",
+            "text": "Common",
+            "newline": true
+          },
+          {
+            "name": "Skills",
+            "text": "Acrobatics +11, Athletics +15, Medicine +11, Survival +11,  0",
+            "newline": true
+          },
+          {
+            "name": "Str",
+            "text": "+4",
+            "newline": true
+          },
+          {
+            "name": "Dex",
+            "text": "+2"
+          },
+          {
+            "name": "Con",
+            "text": "+3"
+          },
+          {
+            "name": "Int",
+            "text": "+1"
+          },
+          {
+            "name": "Wis",
+            "text": "-1"
+          },
+          {
+            "name": "Cha",
+            "text": "0"
+          },
+          {
+            "name": "Items",
+            "text": "full plate, halberd, simple manacles (2), lesser healing potion 2d8+5",
+            "newline": true
+          },
+          {
+            "name": "AC",
+            "text": "21",
+            "hr": true
+          },
+          {
+            "name": "Fort",
+            "text": "+15"
+          },
+          {
+            "name": "Ref",
+            "text": "+11"
+          },
+          {
+            "name": "Will",
+            "text": "+10"
+          },
+          {
+            "name": "HP",
+            "text": "65",
+            "newline": true
+          },
+          {
+            "name": "Speed",
+            "text": "25",
+            "hr": true
+          },
+          {
+            "name": "Melee",
+            "action": "single",
+            "text": "halberd (reach, trip) +15 1d10+8 P, S",
+            "newline": true
+          },
+          {
+            "name": "Arrest",
+            "text": "[reaction] On trip (vs reflex DC) success, spend [single] to immediately attempt to grapple (vs fort DC)",
+            "newline": true
+          },
+          {
+            "name": "Restrain",
+            "text": "[single] Apply manacles to a person grappled by another Gilded Rose member",
+            "newline": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dockhand",
+      "type": "Creature 1",
+      "traits": [
+        "Medium"
+      ],
+      "stats": [
+        {
+          "name": "Perception",
+          "text": "+3"
+        },
+        {
+          "name": "Languages",
+          "text": "common",
+          "newline": true
+        },
+        {
+          "name": "Skills",
+          "text": "Acrobatics +3, Athletics +7, Intimidation +4, Lore (Labor) +4",
+          "newline": true
+        },
+        {
+          "name": "Str",
+          "text": "+3",
+          "newline": true
+        },
+        {
+          "name": "Dex",
+          "text": "+1"
+        },
+        {
+          "name": "Con",
+          "text": "+3"
+        },
+        {
+          "name": "Int",
+          "text": "0"
+        },
+        {
+          "name": "Wis",
+          "text": "+1"
+        },
+        {
+          "name": "Cha",
+          "text": "0"
+        },
+        {
+          "name": "Items",
+          "text": "empty bottle (3), whiskey (1), work clothes",
+          "newline": true
+        },
+        {
+          "name": "AC",
+          "text": "14",
+          "hr": true
+        },
+        {
+          "name": "Fort",
+          "text": "+7"
+        },
+        {
+          "name": "Ref",
+          "text": "+5"
+        },
+        {
+          "name": "Will",
+          "text": "+3"
+        },
+        {
+          "name": "HP",
+          "text": "20",
+          "newline": true
+        },
+        {
+          "name": "Speed",
+          "text": "25",
+          "hr": true
+        },
+        {
+          "name": "Melee",
+          "action": "single",
+          "text": "fist (agile, nonlethal, unarmed) +7 1d4+3 B",
+          "newline": true
+        },
+        {
+          "name": "Ranged",
+          "action": "single",
+          "text": "bottle (agile, thrown 15ft) +5 1d4+3 B",
+          "newline": true
+        },
+        {
+          "name": "Heft Crate",
+          "text": "[double] picks up crate and heaves up to 15 ft. 5ft burst for 2d6 bludgeoning with DC13 basic reflex save, terrain becomes difficult",
+          "newline": true
+        },
+        {
+          "name": "Swig",
+          "text": "[double] draw a bottle or grab a bottle of alcohol and drink the whole thing. For 1min, +2 item bonus to melee damage rolls and saving throws against fear but is off-guard",
+          "newline": true
+        }
+      ]
     }
   ],
   "description": "Continuing Adventures in Uruzad Wilds",
@@ -5055,7 +5344,7 @@
     },
     {
       "path": "uruzad.md",
-      "label": "URUZAD.MD",
+      "label": "Uruzad Region Map",
       "tags": [],
       "entry": {
         "path": "uruzad.md",
@@ -5960,6 +6249,55 @@
       "tags": [
         "location"
       ]
+    },
+    {
+      "path": "map-stormhaven-ch3.jpg",
+      "label": "Location Burnt Stormhaven",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "map-uruzad-ch3.jpg",
+      "label": "Map Updated Uruzad",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "location-location-misty-shore.png",
+      "label": "location-misty-shore",
+      "tags": [
+        "location"
+      ]
+    },
+    {
+      "path": "portrait-portrait-valarie-cross.png",
+      "label": "portrait-valarie-cross",
+      "tags": [
+        "portrait"
+      ]
+    },
+    {
+      "path": "portrait-portrait-hersong.png",
+      "label": "portrait-hersong",
+      "tags": [
+        "portrait"
+      ],
+      "entry": {
+        "path": "portrait-portrait-hersong.png",
+        "label": "portrait-hersong",
+        "tags": [
+          "portrait"
+        ]
+      }
+    },
+    {
+      "path": "portrait-portrait-olac.png",
+      "label": "portrait-olac",
+      "tags": [
+        "portrait"
+      ]
     }
   ],
   "maps": [
@@ -6164,6 +6502,42 @@
       "entry": {
         "path": "events.md",
         "label": "EVENTS.MD",
+        "tags": []
+      }
+    }
+  ],
+  "session": [
+    {
+      "path": "session-history.md",
+      "label": "SESSION HISTORY.MD",
+      "tags": [],
+      "entry": {
+        "path": "session-history.md",
+        "label": "SESSION HISTORY.MD",
+        "tags": []
+      }
+    }
+  ],
+  "stormhaven.md": [
+    {
+      "path": "stormhaven.md",
+      "label": "STORMHAVEN.MD",
+      "tags": [],
+      "entry": {
+        "path": "stormhaven.md",
+        "label": "STORMHAVEN.MD",
+        "tags": []
+      }
+    }
+  ],
+  "stormhaven": [
+    {
+      "path": "stormhaven-revolt-notes.md",
+      "label": "STORMHAVEN REVOLT NOTES.MD",
+      "tags": [],
+      "entry": {
+        "path": "stormhaven-revolt-notes.md",
+        "label": "STORMHAVEN REVOLT NOTES.MD",
         "tags": []
       }
     }

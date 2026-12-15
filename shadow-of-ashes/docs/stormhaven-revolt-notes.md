@@ -27,3 +27,9 @@
 
 ## The Rat's Nest
 Now hosts Burt, Xugan. Zara and Fadon can be relocated here.
+
+## Battle at the Bazaar Square
+
+- Valarie Cross
+- Hersong Stoutstone (Rydia's brother, from Solaria)
+- Olac
